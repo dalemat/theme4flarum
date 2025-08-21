@@ -1,0 +1,410 @@
+[
+  {
+    "id": "inter",
+    "name": "Inter",
+    "google": "Inter",
+    "css": "'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial"
+  },
+  {
+    "id": "roboto",
+    "name": "Roboto",
+    "google": "Roboto",
+    "css": "'Roboto', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial"
+  },
+  {
+    "id": "opensans",
+    "name": "Open Sans",
+    "google": "Open+Sans",
+    "css": "'Open Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial"
+  },
+  {
+    "id": "poppins",
+    "name": "Poppins",
+    "google": "Poppins",
+    "css": "'Poppins', ui-sans-serif, system-ui, -apple-system"
+  },
+  {
+    "id": "montserrat",
+    "name": "Montserrat",
+    "google": "Montserrat",
+    "css": "'Montserrat', ui-sans-serif, system-ui"
+  },
+  {
+    "id": "raleway",
+    "name": "Raleway",
+    "google": "Raleway",
+    "css": "'Raleway', ui-sans-serif"
+  },
+  {
+    "id": "nunito",
+    "name": "Nunito",
+    "google": "Nunito",
+    "css": "'Nunito', ui-sans-serif"
+  },
+  {
+    "id": "lato",
+    "name": "Lato",
+    "google": "Lato",
+    "css": "'Lato', ui-sans-serif"
+  },
+  {
+    "id": "mukta",
+    "name": "Mukta",
+    "google": "Mukta",
+    "css": "'Mukta', ui-sans-serif"
+  },
+  {
+    "id": "worksans",
+    "name": "Work Sans",
+    "google": "Work+Sans",
+    "css": "'Work Sans', ui-sans-serif"
+  },
+  {
+    "id": "rubik",
+    "name": "Rubik",
+    "google": "Rubik",
+    "css": "'Rubik', ui-sans-serif"
+  },
+  {
+    "id": "archivo",
+    "name": "Archivo",
+    "google": "Archivo",
+    "css": "'Archivo', ui-sans-serif"
+  },
+  {
+    "id": "manrope",
+    "name": "Manrope",
+    "google": "Manrope",
+    "css": "'Manrope', ui-sans-serif"
+  },
+  {
+    "id": "urbanist",
+    "name": "Urbanist",
+    "google": "Urbanist",
+    "css": "'Urbanist', ui-sans-serif"
+  },
+  {
+    "id": "barlow",
+    "name": "Barlow",
+    "google": "Barlow",
+    "css": "'Barlow', ui-sans-serif"
+  },
+  {
+    "id": "mulish",
+    "name": "Mulish",
+    "google": "Mulish",
+    "css": "'Mulish', ui-sans-serif"
+  },
+  {
+    "id": "source-sans",
+    "name": "Source Sans 3",
+    "google": "Source+Sans+3",
+    "css": "'Source Sans 3', ui-sans-serif"
+  },
+  {
+    "id": "heebo",
+    "name": "Heebo",
+    "google": "Heebo",
+    "css": "'Heebo', ui-sans-serif"
+  },
+  {
+    "id": "figtree",
+    "name": "Figtree",
+    "google": "Figtree",
+    "css": "'Figtree', ui-sans-serif"
+  },
+  {
+    "id": "questrial",
+    "name": "Questrial",
+    "google": "Questrial",
+    "css": "'Questrial', ui-sans-serif"
+  },
+  {
+    "id": "assistant",
+    "name": "Assistant",
+    "google": "Assistant",
+    "css": "'Assistant', ui-sans-serif"
+  },
+  {
+    "id": "kanit",
+    "name": "Kanit",
+    "google": "Kanit",
+    "css": "'Kanit', ui-sans-serif"
+  },
+  {
+    "id": "tomh",
+    "name": "Titillium Web",
+    "google": "Titillium+Web",
+    "css": "'Titillium Web', ui-sans-serif"
+  },
+  {
+    "id": "ibmplex",
+    "name": "IBM Plex Sans",
+    "google": "IBM+Plex+Sans",
+    "css": "'IBM Plex Sans', ui-sans-serif"
+  },
+  {
+    "id": "asap",
+    "name": "Asap",
+    "google": "Asap",
+    "css": "'Asap', ui-sans-serif"
+  },
+  {
+    "id": "exo2",
+    "name": "Exo 2",
+    "google": "Exo+2",
+    "css": "'Exo 2', ui-sans-serif"
+  },
+  {
+    "id": "spartan",
+    "name": "League Spartan",
+    "google": "League+Spartan",
+    "css": "'League Spartan', ui-sans-serif"
+  },
+  {
+    "id": "dm-sans",
+    "name": "DM Sans",
+    "google": "DM+Sans",
+    "css": "'DM Sans', ui-sans-serif"
+  },
+  {
+    "id": "sora",
+    "name": "Sora",
+    "google": "Sora",
+    "css": "'Sora', ui-sans-serif"
+  },
+  {
+    "id": "pt-sans",
+    "name": "PT Sans",
+    "google": "PT+Sans",
+    "css": "'PT Sans', ui-sans-serif"
+  },
+  {
+    "id": "oxygen",
+    "name": "Oxygen",
+    "google": "Oxygen",
+    "css": "'Oxygen', ui-sans-serif"
+  },
+  {
+    "id": "ubuntu",
+    "name": "Ubuntu",
+    "google": "Ubuntu",
+    "css": "'Ubuntu', ui-sans-serif"
+  },
+  {
+    "id": "noto",
+    "name": "Noto Sans",
+    "google": "Noto+Sans",
+    "css": "'Noto Sans', ui-sans-serif"
+  },
+  {
+    "id": "eps",
+    "name": "Epilogue",
+    "google": "Epilogue",
+    "css": "'Epilogue', ui-sans-serif"
+  },
+  {
+    "id": "maven",
+    "name": "Maven Pro",
+    "google": "Maven+Pro",
+    "css": "'Maven Pro', ui-sans-serif"
+  },
+  {
+    "id": "catamaran",
+    "name": "Catamaran",
+    "google": "Catamaran",
+    "css": "'Catamaran', ui-sans-serif"
+  },
+  {
+    "id": "barlow-cond",
+    "name": "Barlow Condensed",
+    "google": "Barlow+Condensed",
+    "css": "'Barlow Condensed', ui-sans-serif"
+  },
+  {
+    "id": "lexend",
+    "name": "Lexend",
+    "google": "Lexend",
+    "css": "'Lexend', ui-sans-serif"
+  },
+  {
+    "id": "jost",
+    "name": "Jost",
+    "google": "Jost",
+    "css": "'Jost', ui-sans-serif"
+  },
+  {
+    "id": "kumbh",
+    "name": "Kumbh Sans",
+    "google": "Kumbh+Sans",
+    "css": "'Kumbh Sans', ui-sans-serif"
+  },
+  {
+    "id": "hanken",
+    "name": "Hanken Grotesk",
+    "google": "Hanken+Grotesk",
+    "css": "'Hanken Grotesk', ui-sans-serif"
+  },
+  {
+    "id": "space-grotesk",
+    "name": "Space Grotesk",
+    "google": "Space+Grotesk",
+    "css": "'Space Grotesk', ui-sans-serif"
+  },
+  {
+    "id": "plus-jakarta",
+    "name": "Plus Jakarta Sans",
+    "google": "Plus+Jakarta+Sans",
+    "css": "'Plus Jakarta Sans', ui-sans-serif"
+  },
+  {
+    "id": "golos",
+    "name": "Golos Text",
+    "google": "Golos+Text",
+    "css": "'Golos Text', ui-sans-serif"
+  },
+  {
+    "id": "instrument",
+    "name": "Instrument Sans",
+    "google": "Instrument+Sans",
+    "css": "'Instrument Sans', ui-sans-serif"
+  },
+  {
+    "id": "satoshi",
+    "name": "Satoshi",
+    "google": "Satoshi",
+    "css": "'Satoshi', ui-sans-serif"
+  },
+  {
+    "id": "cabin",
+    "name": "Cabin",
+    "google": "Cabin",
+    "css": "'Cabin', ui-sans-serif"
+  },
+  {
+    "id": "varela",
+    "name": "Varela Round",
+    "google": "Varela+Round",
+    "css": "'Varela Round', ui-sans-serif"
+  },
+  {
+    "id": "karla",
+    "name": "Karla",
+    "google": "Karla",
+    "css": "'Karla', ui-sans-serif"
+  },
+  {
+    "id": "hind",
+    "name": "Hind",
+    "google": "Hind",
+    "css": "'Hind', ui-sans-serif"
+  },
+  {
+    "id": "palanquin",
+    "name": "Palanquin",
+    "google": "Palanquin",
+    "css": "'Palanquin', ui-sans-serif"
+  },
+  {
+    "id": "dosis",
+    "name": "Dosis",
+    "google": "Dosis",
+    "css": "'Dosis', ui-sans-serif"
+  },
+  {
+    "id": "prompt",
+    "name": "Prompt",
+    "google": "Prompt",
+    "css": "'Prompt', ui-sans-serif"
+  },
+  {
+    "id": "tienne",
+    "name": "Tienne",
+    "google": "Tienne",
+    "css": "'Tienne', serif"
+  },
+  {
+    "id": "lora",
+    "name": "Lora",
+    "google": "Lora",
+    "css": "'Lora', serif"
+  },
+  {
+    "id": "playfair",
+    "name": "Playfair Display",
+    "google": "Playfair+Display",
+    "css": "'Playfair Display', serif"
+  },
+  {
+    "id": "merriweather",
+    "name": "Merriweather",
+    "google": "Merriweather",
+    "css": "'Merriweather', serif"
+  },
+  {
+    "id": "sourceserif",
+    "name": "Source Serif 4",
+    "google": "Source+Serif+4",
+    "css": "'Source Serif 4', serif"
+  },
+  {
+    "id": "spline",
+    "name": "Spline Sans",
+    "google": "Spline+Sans",
+    "css": "'Spline Sans', ui-sans-serif"
+  },
+  {
+    "id": "atkinson",
+    "name": "Atkinson Hyperlegible",
+    "google": "Atkinson+Hyperlegible",
+    "css": "'Atkinson Hyperlegible', ui-sans-serif"
+  },
+  {
+    "id": "redhat",
+    "name": "Red Hat Text",
+    "google": "Red+Hat+Text",
+    "css": "'Red Hat Text', ui-sans-serif"
+  },
+  {
+    "id": "gentium",
+    "name": "Gentium Book Plus",
+    "google": "Gentium+Book+Plus",
+    "css": "'Gentium Book Plus', serif"
+  },
+  {
+    "id": "pt-serif",
+    "name": "PT Serif",
+    "google": "PT+Serif",
+    "css": "'PT Serif', serif"
+  },
+  {
+    "id": "spectral",
+    "name": "Spectral",
+    "google": "Spectral",
+    "css": "'Spectral', serif"
+  },
+  {
+    "id": "inter-tight",
+    "name": "Inter Tight",
+    "google": "Inter+Tight",
+    "css": "'Inter Tight', ui-sans-serif"
+  },
+  {
+    "id": "geist",
+    "name": "Geist Sans",
+    "google": "Geist+Sans",
+    "css": "'Geist Sans', ui-sans-serif"
+  },
+  {
+    "id": "clash",
+    "name": "Clash Grotesk",
+    "google": "Clash+Grotesk",
+    "css": "'Clash Grotesk', ui-sans-serif"
+  },
+  {
+    "id": "avenirlike",
+    "name": "Avenir-Like (System)",
+    "google": null,
+    "css": "Avenir, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+  }
+]
