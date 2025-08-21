@@ -1,35 +1,31 @@
-# Pro Themes (CryptoForex) — Flarum Extension
+# CryptoForex Pro Themes — Option A (User + Admin)
 
-A complete theming system for a crypto/forex Flarum forum, inspired by CoinGecko, Spectrum, and Reddit.
-
-- 60+ professional presets (dark, light, neon, finance-focused palettes)
-- 60+ font families (toggle Google Fonts on/off)
-- Per-user theme, font, font size, border-radius, density
-- Admin defaults + brand colors + custom CSS vars
-- Theme switcher in the header for instant preview
+- Flarum 1.8 compatible
+- 50+ theme presets (resources/config/presets.json)
+- 60+ fonts (manifest at resources/config/fonts.json)
+- Local font loading via /assets/extensions/cryptoforex-pro-themes/fonts.css
 
 ## Install
-
-### Option A: Manual (zip upload)
-1. Upload the `cryptoforex-flarum-pro-themes` folder to `./extensions/cryptoforex/flarum-pro-themes` on your Flarum server.
-2. From the forum root, run:
+1. Upload this folder to: `extensions/cryptoforex/flarum-pro-themes`
+2. From Flarum root:
    ```bash
    composer config repositories.cryptoforex-pro-themes path ./extensions/cryptoforex/flarum-pro-themes
    composer require cryptoforex/flarum-pro-themes:* --prefer-source --no-update
    composer update
    php flarum cache:clear
    ```
-3. Enable the extension in Admin → Extensions.
+3. Enable in Admin → Extensions.
 
-### Option B: Local Dev (symlink)
-- Same as above but point the composer path repo to your local directory.
+## Fonts (Local)
+This extension references local `.woff2` files in `public/fonts/`. To fetch and bundle the 60 fonts:
 
-## Customize
+```bash
+php extensions/cryptoforex/flarum-pro-themes/bin/fetch-fonts.php
+php flarum cache:clear
+```
 
-- Edit `assets/cryptoforex-presets.json` to tweak or add presets. Each preset sets CSS variables.
-- Edit `assets/cryptoforex-fonts.json` to add/remove fonts.
-- Toggle Google Fonts in Admin if you prefer local/system fonts.
-- Add custom variables in Admin → Pro Themes → Custom CSS Variables.
+After running, Flarum will publish assets to `/assets/extensions/cryptoforex-pro-themes/` including `fonts.css` and the `.woff2` files.
 
-## Notes
-- This ships with plain ES modules for admin/forum JS. In production, compile to `js/dist` per Flarum docs, or use Flarum's build tooling. For quick testing, you can use a simple bundler or point to these files with a basic build.
+## Modes
+- Option A: includes a simple user theme + font picker injected in the header.
+- Option B: admin-only; set `cryptoforex-pro-themes.defaultTheme` in Admin settings.

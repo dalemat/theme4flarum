@@ -1,0 +1,368 @@
+[
+  {
+    "id": "inter",
+    "name": "Inter",
+    "family": "'Inter', ui-sans-serif",
+    "file": "inter-regular.woff2"
+  },
+  {
+    "id": "roboto",
+    "name": "Roboto",
+    "family": "'Roboto', ui-sans-serif",
+    "file": "roboto-regular.woff2"
+  },
+  {
+    "id": "opensans",
+    "name": "Open Sans",
+    "family": "'Open Sans', ui-sans-serif",
+    "file": "opensans-regular.woff2"
+  },
+  {
+    "id": "poppins",
+    "name": "Poppins",
+    "family": "'Poppins', ui-sans-serif",
+    "file": "poppins-regular.woff2"
+  },
+  {
+    "id": "montserrat",
+    "name": "Montserrat",
+    "family": "'Montserrat', ui-sans-serif",
+    "file": "montserrat-regular.woff2"
+  },
+  {
+    "id": "raleway",
+    "name": "Raleway",
+    "family": "'Raleway', ui-sans-serif",
+    "file": "raleway-regular.woff2"
+  },
+  {
+    "id": "nunito",
+    "name": "Nunito",
+    "family": "'Nunito', ui-sans-serif",
+    "file": "nunito-regular.woff2"
+  },
+  {
+    "id": "lato",
+    "name": "Lato",
+    "family": "'Lato', ui-sans-serif",
+    "file": "lato-regular.woff2"
+  },
+  {
+    "id": "mukta",
+    "name": "Mukta",
+    "family": "'Mukta', ui-sans-serif",
+    "file": "mukta-regular.woff2"
+  },
+  {
+    "id": "worksans",
+    "name": "Work Sans",
+    "family": "'Work Sans', ui-sans-serif",
+    "file": "worksans-regular.woff2"
+  },
+  {
+    "id": "rubik",
+    "name": "Rubik",
+    "family": "'Rubik', ui-sans-serif",
+    "file": "rubik-regular.woff2"
+  },
+  {
+    "id": "archivo",
+    "name": "Archivo",
+    "family": "'Archivo', ui-sans-serif",
+    "file": "archivo-regular.woff2"
+  },
+  {
+    "id": "manrope",
+    "name": "Manrope",
+    "family": "'Manrope', ui-sans-serif",
+    "file": "manrope-regular.woff2"
+  },
+  {
+    "id": "urbanist",
+    "name": "Urbanist",
+    "family": "'Urbanist', ui-sans-serif",
+    "file": "urbanist-regular.woff2"
+  },
+  {
+    "id": "barlow",
+    "name": "Barlow",
+    "family": "'Barlow', ui-sans-serif",
+    "file": "barlow-regular.woff2"
+  },
+  {
+    "id": "mulish",
+    "name": "Mulish",
+    "family": "'Mulish', ui-sans-serif",
+    "file": "mulish-regular.woff2"
+  },
+  {
+    "id": "source-sans",
+    "name": "Source Sans 3",
+    "family": "'Source Sans 3', ui-sans-serif",
+    "file": "source-sans-regular.woff2"
+  },
+  {
+    "id": "heebo",
+    "name": "Heebo",
+    "family": "'Heebo', ui-sans-serif",
+    "file": "heebo-regular.woff2"
+  },
+  {
+    "id": "figtree",
+    "name": "Figtree",
+    "family": "'Figtree', ui-sans-serif",
+    "file": "figtree-regular.woff2"
+  },
+  {
+    "id": "questrial",
+    "name": "Questrial",
+    "family": "'Questrial', ui-sans-serif",
+    "file": "questrial-regular.woff2"
+  },
+  {
+    "id": "assistant",
+    "name": "Assistant",
+    "family": "'Assistant', ui-sans-serif",
+    "file": "assistant-regular.woff2"
+  },
+  {
+    "id": "kanit",
+    "name": "Kanit",
+    "family": "'Kanit', ui-sans-serif",
+    "file": "kanit-regular.woff2"
+  },
+  {
+    "id": "titillium",
+    "name": "Titillium Web",
+    "family": "'Titillium Web', ui-sans-serif",
+    "file": "titillium-regular.woff2"
+  },
+  {
+    "id": "ibmplex",
+    "name": "IBM Plex Sans",
+    "family": "'IBM Plex Sans', ui-sans-serif",
+    "file": "ibmplex-regular.woff2"
+  },
+  {
+    "id": "asap",
+    "name": "Asap",
+    "family": "'Asap', ui-sans-serif",
+    "file": "asap-regular.woff2"
+  },
+  {
+    "id": "exo2",
+    "name": "Exo 2",
+    "family": "'Exo 2', ui-sans-serif",
+    "file": "exo2-regular.woff2"
+  },
+  {
+    "id": "spartan",
+    "name": "League Spartan",
+    "family": "'League Spartan', ui-sans-serif",
+    "file": "spartan-regular.woff2"
+  },
+  {
+    "id": "dm-sans",
+    "name": "DM Sans",
+    "family": "'DM Sans', ui-sans-serif",
+    "file": "dm-sans-regular.woff2"
+  },
+  {
+    "id": "sora",
+    "name": "Sora",
+    "family": "'Sora', ui-sans-serif",
+    "file": "sora-regular.woff2"
+  },
+  {
+    "id": "pt-sans",
+    "name": "PT Sans",
+    "family": "'PT Sans', ui-sans-serif",
+    "file": "pt-sans-regular.woff2"
+  },
+  {
+    "id": "oxygen",
+    "name": "Oxygen",
+    "family": "'Oxygen', ui-sans-serif",
+    "file": "oxygen-regular.woff2"
+  },
+  {
+    "id": "ubuntu",
+    "name": "Ubuntu",
+    "family": "'Ubuntu', ui-sans-serif",
+    "file": "ubuntu-regular.woff2"
+  },
+  {
+    "id": "noto",
+    "name": "Noto Sans",
+    "family": "'Noto Sans', ui-sans-serif",
+    "file": "noto-regular.woff2"
+  },
+  {
+    "id": "epilogue",
+    "name": "Epilogue",
+    "family": "'Epilogue', ui-sans-serif",
+    "file": "epilogue-regular.woff2"
+  },
+  {
+    "id": "maven",
+    "name": "Maven Pro",
+    "family": "'Maven Pro', ui-sans-serif",
+    "file": "maven-regular.woff2"
+  },
+  {
+    "id": "catamaran",
+    "name": "Catamaran",
+    "family": "'Catamaran', ui-sans-serif",
+    "file": "catamaran-regular.woff2"
+  },
+  {
+    "id": "barlow-cond",
+    "name": "Barlow Condensed",
+    "family": "'Barlow Condensed', ui-sans-serif",
+    "file": "barlow-cond-regular.woff2"
+  },
+  {
+    "id": "lexend",
+    "name": "Lexend",
+    "family": "'Lexend', ui-sans-serif",
+    "file": "lexend-regular.woff2"
+  },
+  {
+    "id": "jost",
+    "name": "Jost",
+    "family": "'Jost', ui-sans-serif",
+    "file": "jost-regular.woff2"
+  },
+  {
+    "id": "kumbh",
+    "name": "Kumbh Sans",
+    "family": "'Kumbh Sans', ui-sans-serif",
+    "file": "kumbh-regular.woff2"
+  },
+  {
+    "id": "hanken",
+    "name": "Hanken Grotesk",
+    "family": "'Hanken Grotesk', ui-sans-serif",
+    "file": "hanken-regular.woff2"
+  },
+  {
+    "id": "space-grotesk",
+    "name": "Space Grotesk",
+    "family": "'Space Grotesk', ui-sans-serif",
+    "file": "space-grotesk-regular.woff2"
+  },
+  {
+    "id": "plus-jakarta",
+    "name": "Plus Jakarta Sans",
+    "family": "'Plus Jakarta Sans', ui-sans-serif",
+    "file": "plus-jakarta-regular.woff2"
+  },
+  {
+    "id": "golos",
+    "name": "Golos Text",
+    "family": "'Golos Text', ui-sans-serif",
+    "file": "golos-regular.woff2"
+  },
+  {
+    "id": "instrument",
+    "name": "Instrument Sans",
+    "family": "'Instrument Sans', ui-sans-serif",
+    "file": "instrument-regular.woff2"
+  },
+  {
+    "id": "satoshi",
+    "name": "Satoshi",
+    "family": "'Satoshi', ui-sans-serif",
+    "file": "satoshi-regular.woff2"
+  },
+  {
+    "id": "cabin",
+    "name": "Cabin",
+    "family": "'Cabin', ui-sans-serif",
+    "file": "cabin-regular.woff2"
+  },
+  {
+    "id": "varela",
+    "name": "Varela Round",
+    "family": "'Varela Round', ui-sans-serif",
+    "file": "varela-regular.woff2"
+  },
+  {
+    "id": "karla",
+    "name": "Karla",
+    "family": "'Karla', ui-sans-serif",
+    "file": "karla-regular.woff2"
+  },
+  {
+    "id": "hind",
+    "name": "Hind",
+    "family": "'Hind', ui-sans-serif",
+    "file": "hind-regular.woff2"
+  },
+  {
+    "id": "palanquin",
+    "name": "Palanquin",
+    "family": "'Palanquin', ui-sans-serif",
+    "file": "palanquin-regular.woff2"
+  },
+  {
+    "id": "dosis",
+    "name": "Dosis",
+    "family": "'Dosis', ui-sans-serif",
+    "file": "dosis-regular.woff2"
+  },
+  {
+    "id": "prompt",
+    "name": "Prompt",
+    "family": "'Prompt', ui-sans-serif",
+    "file": "prompt-regular.woff2"
+  },
+  {
+    "id": "lora",
+    "name": "Lora",
+    "family": "'Lora', ui-sans-serif",
+    "file": "lora-regular.woff2"
+  },
+  {
+    "id": "playfair",
+    "name": "Playfair Display",
+    "family": "'Playfair Display', ui-sans-serif",
+    "file": "playfair-regular.woff2"
+  },
+  {
+    "id": "merriweather",
+    "name": "Merriweather",
+    "family": "'Merriweather', ui-sans-serif",
+    "file": "merriweather-regular.woff2"
+  },
+  {
+    "id": "source-serif",
+    "name": "Source Serif 4",
+    "family": "'Source Serif 4', ui-sans-serif",
+    "file": "source-serif-regular.woff2"
+  },
+  {
+    "id": "redhat",
+    "name": "Red Hat Text",
+    "family": "'Red Hat Text', ui-sans-serif",
+    "file": "redhat-regular.woff2"
+  },
+  {
+    "id": "gentium",
+    "name": "Gentium Book Plus",
+    "family": "'Gentium Book Plus', ui-sans-serif",
+    "file": "gentium-regular.woff2"
+  },
+  {
+    "id": "pt-serif",
+    "name": "PT Serif",
+    "family": "'PT Serif', ui-sans-serif",
+    "file": "pt-serif-regular.woff2"
+  },
+  {
+    "id": "spectral",
+    "name": "Spectral",
+    "family": "'Spectral', ui-sans-serif",
+    "file": "spectral-regular.woff2"
+  }
+]

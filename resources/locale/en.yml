@@ -1,3 +1,4 @@
-pro-themes:
+crypto-forex-pro-themes:
   admin:
-    title: Pro Themes
+    settings:
+      title: 'CryptoForex Pro Themes Settings'

@@ -1,37 +1,25 @@
 {
   "name": "cryptoforex/flarum-pro-themes",
-  "description": "Pro Theming System for Flarum: 50+ presets, 60+ fonts, per-user & admin controls.",
+  "description": "Professional theming system with 50+ styles and 60 fonts for Flarum",
   "type": "flarum-extension",
-  "keywords": [
-    "flarum",
-    "theme",
-    "theming",
-    "fonts",
-    "crypto",
-    "forex"
-  ],
-  "license": "MIT",
-  "authors": [
-    {
-      "name": "DAVE & ChatGPT",
-      "email": "none@example.com"
-    }
-  ],
   "require": {
-    "flarum/core": "^1.8.0"
+    "flarum/core": "^1.8"
   },
   "autoload": {
     "psr-4": {
-      "Cryptoforex\\ProThemes\\": "src/"
+      "CryptoForex\\ProThemes\\": "src/"
     }
   },
   "extra": {
     "flarum-extension": {
-      "title": "Pro Themes (CryptoForex)",
-      "category": "appearance"
+      "title": "CryptoForex Pro Themes",
+      "icon": {
+        "name": "fas fa-palette",
+        "backgroundColor": "#0c3c78",
+        "color": "#fff"
+      }
     }
   },
-  "autoload-dev": {},
   "minimum-stability": "stable",
   "prefer-stable": true
 }
